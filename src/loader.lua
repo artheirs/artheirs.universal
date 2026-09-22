@@ -40,6 +40,10 @@ local GAMES = {
         name      = "Ride a Pet",
         universal = "https://api.luarmor.net/files/v4/loaders/070dbcde33b3bbbea8c5ad43bdec468d.lua",
     },
+    [5595353122] = {
+        name      = "Project Slayers 2",
+        universal = "https://api.luarmor.net/files/v4/loaders/48b04b956069fff6ca4f53e26791db9d.lua",
+    },
 }
 
 local UIS       = game:GetService("UserInputService")
