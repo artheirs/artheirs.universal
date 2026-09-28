@@ -9,7 +9,7 @@ local GAMES = {
     },
     [9051406594] = {
         name      = "Dueling Grounds",
-        universal = "https://api.luarmor.net/files/v4/loaders/ebdfe08c86f5692fe4cfbce17b41fee5.lua",
+        universal = "https://api.luarmor.net/files/v4/loaders/a7942d335b6529703dffe928e4051f5d.lua",
     },
     [10200395747] = {
         name      = "Grow a Garden 2",
