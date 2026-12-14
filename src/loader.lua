@@ -23,6 +23,10 @@ local GAMES = {
         name      = "Drag an Egg",
         universal = "https://api.luarmor.net/files/v4/loaders/ea8d90180f38d5f3cad579b144674329.lua",
     },
+    [10769315427] = {
+        name      = "Steal a Pet and Ride It",
+        universal = "https://api.luarmor.net/files/v4/loaders/63297cdf4a18785db299c358f2403bc6.lua",
+    },
 }
 
 local gameDef = GAMES[game.GameId]
