@@ -1,4 +1,3 @@
--- Mode keyless sementara (server artheirs.xyz sedang down). Tanpa key.
 local GAMES = {
     [6739698191] = {
         name      = "Violence District",
